@@ -9,6 +9,7 @@ RDKB_COMPONENTS_ROOT_GIT ?= "git://${RDK_GIT}/rdk/rdkb/components"
 RDKB_CCSP_ROOT_GIT ?= "git://${RDK_GIT}/rdk/rdkb/components/opensource/ccsp"
 RDK_GIT_BRANCH ?= "stable2"
 CCSP_GIT_BRANCH ?= "stable2"
+
 PROJECT_BRANCH ?= "default"
 
 CMF_GIT_ROOT ?= "git://code.rdkcentral.com/r"
@@ -29,6 +30,7 @@ CMF_GITHUB_RELEASE_BRANCH ?= "release"
 CMF_GITHUB_STABLE2_BRANCH ?= "stable2"
 CMF_GITHUB_RBUS_BRANCH ?= "rbus-2.0"
 PROJECT_BRANCH = "${@d.getVar("CMF_GIT_BRANCH").replace('/','-')}"
+
 
 RDK_RELEASE ?= "6.1"
 RELEASE_VERSION = "${@time.strftime("${RDK_RELEASE}.%m.%d.%y",time.gmtime())}"
